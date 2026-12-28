@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-StreamLive Pro is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://streamlivepro.io/
+StreamLive Pro provides an AI‑driven platform that lets creators and businesses record, edit, and publish video content as Shorts and live streams across multiple social networks. Users upload a single video or go live once, and the service automatically cuts, captions, translates, and distributes the content to up to 34 networks, with up to 20 live destinations on the Studio plan.
+
+**Areas:** Live Streaming · Video Editing · Multistream · Shorts · Translation
+
+## StreamLive Pro on APIs.io
+
+Everything profiled for StreamLive Pro is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/streamlivepro-io/](https://apis.io/providers/streamlivepro-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [StreamLive Pro Account API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-account-api/) — The Account API from StreamLive Pro, for account.
+- [StreamLive Pro Analytics API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-analytics-api/) — The Analytics API from StreamLive Pro, for analytics.
+- [StreamLive Pro Cameras (planned) API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-cameras-planned-api/) — The Cameras (planned) API from StreamLive Pro, for cameras (planned).
+- [StreamLive Pro Clips API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-clips-api/) — The Clips API from StreamLive Pro, for clips.
+- [StreamLive Pro Comments API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-comments-api/) — The Comments API from StreamLive Pro, for comments.
+- [StreamLive Pro Connections API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-connections-api/) — The Connections API from StreamLive Pro, for connections.
+- [StreamLive Pro Edit API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-edit-api/) — The Edit API from StreamLive Pro, for edit.
+- [StreamLive Pro Lives API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-lives-api/) — The Lives API from StreamLive Pro, for lives.
+- [StreamLive Pro Posts API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-posts-api/) — The Posts API from StreamLive Pro, for posts.
+- [StreamLive Pro Shorts API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-shorts-api/) — The Shorts API from StreamLive Pro, for shorts.
+- [StreamLive Pro Storage API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-storage-api/) — The Storage API from StreamLive Pro, for storage.
+- [StreamLive Pro Translations API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-translations-api/) — The Translations API from StreamLive Pro, for translations.
+- [StreamLive Pro Uploads API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-uploads-api/) — The Uploads API from StreamLive Pro, for uploads.
+- [StreamLive Pro Webhooks API](https://apis.io/apis/streamlivepro-io/streamlivepro-io-webhooks-api/) — The Webhooks API from StreamLive Pro, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Streamlivepro Io Webhooks](https://apis.io/asyncapis/streamlivepro-io/streamlivepro-io-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [StreamLive Pro Agentic Access](https://apis.io/agentic-access/streamlivepro-io/streamlivepro-io-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Streamlivepro Io Context](https://apis.io/jsonld/streamlivepro-io/streamlivepro-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StreamLive Pro API Rules](https://apis.io/rules/streamlivepro-io/streamlivepro-io-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StreamLive Pro Authentication](https://apis.io/security/streamlivepro-io/streamlivepro-io-authentication/)
+- [StreamLive Pro Domain Security](https://apis.io/security/streamlivepro-io/streamlivepro-io-domain-security/)
+- [StreamLive Pro Trust Center](https://apis.io/security/streamlivepro-io/streamlivepro-io-trust-center/)
+- [StreamLive Pro Vulnerability Disclosure](https://apis.io/security/streamlivepro-io/streamlivepro-io-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [StreamLive Pro Scopes](https://apis.io/scopes/streamlivepro-io/streamlivepro-io-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [StreamLive Pro Plans Pricing](https://apis.io/plans/streamlivepro-io/streamlivepro-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://streamlivepro.io/)
+- [Documentation](https://streamlivepro.io/developers/api?lang=en)
+- [Getting started](https://streamlivepro.io/blog/en/how-to-start-with-an-ai-agent-for-social-media)
+- [Pricing](https://streamlivepro.io/#pricing)
+- [Sign up](https://streamlivepro.io/register?lang=en)
+- [Support](https://streamlivepro.io/help)
+- [Changelog](https://streamlivepro.io/whats-new)
+- [Blog](https://streamlivepro.io/blog)
+- [Security](https://streamlivepro.io/security)
+- [Compliance](https://streamlivepro.io/trust)
+- [Terms of service](https://streamlivepro.io/terms)
+- [Privacy policy](https://streamlivepro.io/privacy)
+- [GitHub](https://github.com/StreamLivePro)
+- [Status](https://streamlivepro.io/status)
+
+## API Evangelist rating
+
+**Kin Score 67.6** — exemplar · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 60.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 71.9 |
+
+**Agent readiness 70.8** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/streamlivepro-io/](https://apis.io/providers/streamlivepro-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StreamLive Pro: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/streamlivepro-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
